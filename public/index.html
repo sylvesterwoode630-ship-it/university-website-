@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crestfield University</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#142a4c;--leaf:#1f6b52;--sun:#f2b233;--mist:#eef3f1;--white:#fff;--ink:#1c2430}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:18px/1.6 "Source Serif 4",Georgia,serif;color:var(--ink);background:var(--white)}
+h1,h2,h3,.brand,nav,button,.btn,th{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);max-width:14ch}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);color:var(--navy);margin-bottom:1rem}
+p{max-width:65ch}
+a{color:var(--leaf)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;background:var(--white);border-bottom:4px solid var(--sun);z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:66px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:1.3rem;color:var(--navy);text-decoration:none}
+nav{display:flex;gap:1.5rem}
+nav a{color:var(--navy);text-decoration:none;font-size:1rem}
+#menu{display:none}
+button,.btn{background:var(--navy);color:#fff;border:0;border-radius:4px;padding:.75rem 1.3rem;font-size:1rem;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.gold{background:var(--sun);color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:6rem 0 0}
+.hero p{margin:1.2rem 0 2rem;font-size:1.2rem}
+.hero .btn+.btn{background:transparent;border:2px solid #fff;margin-left:.5rem}
+.dates{background:var(--leaf);padding:1.5rem 0}
+.dates .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.dates b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.4rem;color:var(--sun)}
+section{padding:4.5rem 0}
+.alt{background:var(--mist)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+.filters button{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.filters button[aria-pressed=true]{background:var(--navy);color:#fff}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:.9rem .6rem;border-bottom:1px solid #c8d3cf}
+ol{padding-left:1.3rem;margin-bottom:1.5rem}
+li{margin-bottom:.6rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem}
+article{border-top:4px solid var(--leaf);padding-top:1rem;margin-bottom:1.8rem}
+label{display:block;margin-bottom:1rem}
+input,select,textarea{width:100%;font:inherit;padding:.6rem;border:1px solid #8a98a5;border-radius:4px;margin-top:.25rem;background:#fff}
+footer{background:var(--navy);color:#fff;padding:2.5rem 0;font-size:1rem}
+@media(max-width:760px){
+  #menu{display:block}
+  nav{display:none;width:100%;flex-direction:column;gap:.8rem;padding:1rem 0}
+  nav.open{display:flex}
+  .hero{padding-top:3.5rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+img{display:block;width:100%;object-fit:cover}
+.banner{height:clamp(240px,45vw,480px);margin-top:3rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:2rem}
+.gallery img{aspect-ratio:4/3;border-radius:6px}
+fieldset{border:0;border-top:4px solid var(--leaf);padding-top:1rem;margin-bottom:2rem;min-width:0}
+legend{font:700 1.3rem "Bricolage Grotesque",sans-serif;color:var(--navy);padding-right:.6rem}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 1.2rem}
+.check{display:flex;gap:.6rem;align-items:flex-start}
+.check input{width:auto;margin-top:.45rem}
+@media(max-width:480px){.btn,button[type=submit]{display:block;width:100%;text-align:center;margin:0 0 .6rem!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Crestfield University</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#programmes">Programmes</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#apply">Apply</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Learn here. Build what comes next.</h1>
+      <p>Undergraduate and postgraduate degrees with small tutorial groups, working labs and placements with employers.</p>
+      <a class="btn gold" href="#apply">Apply for admission</a>
+      <a class="btn" href="#programmes">Browse programmes</a>
+    </div>
+    <img class="banner" src="https://images.pexels.com/photos/7972537/pexels-photo-7972537.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Students talking together on campus steps">
+    <div class="dates">
+      <div class="wrap">
+        <div><b>15 January</b>Applications open</div>
+        <div><b>30 June</b>Application deadline</div>
+        <div><b>6 September</b>First semester begins</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About Crestfield</h2>
+      <p>Crestfield is a teaching and research university with four schools. Students work on real problems from their first year, with academic advisers who know them by name.</p>
+      <div class="gallery">
+        <img src="https://images.pexels.com/photos/7972533/pexels-photo-7972533.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Students studying together outdoors" loading="lazy">
+        <img src="https://images.pexels.com/photos/3471028/pexels-photo-3471028.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Group discussion in a classroom" loading="lazy">
+        <img src="https://images.pexels.com/photos/7973203/pexels-photo-7973203.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Two students reading and discussing notes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="programmes" class="alt">
+    <div class="wrap">
+      <h2>Programmes</h2>
+      <div class="filters" role="group" aria-label="Filter by school">
+        <button data-f="all" aria-pressed="true">All schools</button>
+        <button data-f="Computing" aria-pressed="false">Computing</button>
+        <button data-f="Business" aria-pressed="false">Business</button>
+        <button data-f="Health" aria-pressed="false">Health</button>
+        <button data-f="Engineering" aria-pressed="false">Engineering</button>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Programme</th><th>School</th><th>Duration</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="admissions">
+    <div class="wrap two">
+      <div>
+        <h2>How to apply</h2>
+        <ol>
+          <li>Choose a programme and check its entry requirements.</li>
+          <li>Complete the online application and upload your results.</li>
+          <li>Pay the application fee online from anywhere.</li>
+          <li>Receive your decision by email.</li>
+        </ol>
+        <a class="btn" href="#apply">Start your application</a>
+      </div>
+      <div id="news">
+        <h2>News and events</h2>
+        <article><h3>Open day on 20 March</h3><p>Tour the campus, meet lecturers and sit in on a sample class.</p></article>
+        <article><h3>New data science lab</h3><p>Computing students now have a dedicated space for research projects.</p></article>
+        <article><h3>Scholarship applications</h3><p>Merit and need-based awards are open to new students.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply">
+    <div class="wrap">
+      <h2>Apply for admission</h2>
+      <p style="margin-bottom:2rem">All fields are required unless marked optional.</p>
+      <form id="application">
+        <fieldset><legend>Your details</legend><div class="fields">
+          <label>First name<input type="text" name="first_name" required autocomplete="given-name"></label>
+          <label>Last name<input type="text" name="last_name" required autocomplete="family-name"></label>
+          <label>Date of birth<input type="date" name="dob" required></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Phone number with country code<input type="tel" name="phone" required autocomplete="tel"></label>
+          <label>Nationality<input type="text" name="nationality" required></label>
+          <label>Home address<input type="text" name="address" required autocomplete="street-address"></label>
+        </div></fieldset>
+        <fieldset><legend>Education</legend><div class="fields">
+          <label>Last school attended<input type="text" name="last_school" required></label>
+          <label>Year completed<input type="number" name="year_completed" required min="1950" max="2027"></label>
+          <label>Results or grades<input type="text" name="grades" required></label>
+          <label>Upload results (PDF or image)<input type="file" name="results" required accept=".pdf,.jpg,.jpeg,.png"></label>
+        </div></fieldset>
+        <fieldset><legend>Programme</legend><div class="fields">
+          <label>Programme<select name="programme" id="programme" required><option value="">Choose a programme</option></select></label>
+          <label>Study mode<select name="mode"><option>Full time</option><option>Part time</option></select></label>
+        </div>
+        <label>Why this programme? (optional)<textarea name="statement" rows="4"></textarea></label></fieldset>
+        <fieldset><legend>Payment method</legend>
+          <label class="check"><input type="radio" name="method" value="paystack" checked><span id="paystack-label">Visa, Mastercard or Mobile Money (Paystack)</span></label>
+          <label class="check" id="paypal-option" hidden><input type="radio" name="method" value="paypal"><span id="paypal-label">PayPal</span></label>
+        </fieldset>
+        <label class="check"><input type="checkbox" name="consent" required>I confirm these details are true and agree to the university using them to process my application.</label>
+        <button type="submit">Submit and pay fee</button>
+        <p id="apply-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>Contact admissions</h2>
+        <p>Email: admissions@crestfield.example<br>Phone: add your number here<br>Address: add your campus address here</p>
+      </div>
+      <form id="form">
+        <label>Full name<input name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>School of interest
+          <select name="school"><option>Computing</option><option>Business</option><option>Health</option><option>Engineering</option></select>
+        </label>
+        <label>Your question<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit">Send question</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> Crestfield University</div></footer>
+
+<script>
+const programmes = [
+  ["BSc Computer Science","Computing","4 years"],
+  ["BSc Information Technology","Computing","4 years"],
+  ["BSc Accounting","Business","4 years"],
+  ["MBA","Business","2 years"],
+  ["BSc Nursing","Health","4 years"],
+  ["BSc Public Health","Health","4 years"],
+  ["BSc Civil Engineering","Engineering","4 years"],
+  ["BSc Electrical Engineering","Engineering","4 years"]
+];
+const rows = document.getElementById("rows");
+function show(filter) {
+  rows.innerHTML = programmes
+    .filter(p => filter === "all" || p[1] === filter)
+    .map(p => `<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td></tr>`)
+    .join("");
+}
+document.querySelectorAll("[data-f]").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", b === btn));
+  show(btn.dataset.f);
+}));
+show("all");
+
+const menu = document.getElementById("menu"), nav = document.getElementById("nav");
+menu.addEventListener("click", () => menu.setAttribute("aria-expanded", nav.classList.toggle("open")));
+nav.addEventListener("click", () => { nav.classList.remove("open"); menu.setAttribute("aria-expanded", false); });
+
+document.getElementById("form").addEventListener("submit", e => {
+  e.preventDefault();
+  // Connect this to your backend to actually deliver messages.
+  document.getElementById("status").textContent = "Demo only: your question was not sent.";
+});
+// Paste the address of your form service or server here to receive applications.
+const APPLICATION_URL = "/api/applications";
+fetch("/api/fee").then(r => r.json()).then(d => {
+  document.getElementById("paystack-label").textContent += `: GHS ${d.fee.toFixed(2)}`;
+  if (d.usd) {
+    document.getElementById("paypal-option").hidden = false;
+    document.getElementById("paypal-label").textContent = `PayPal: USD ${d.usd}`;
+  }
+}).catch(() => {});
+document.getElementById("programme").append(...programmes.map(p => new Option(p[0])));
+document.getElementById("application").addEventListener("submit", async e => {
+  e.preventDefault();
+  const form = e.target, status = document.getElementById("apply-status");
+  const button = form.querySelector("[type=submit]");
+  button.disabled = true;
+  status.textContent = "Sending your application…";
+  try {
+    const res = await fetch(APPLICATION_URL, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error);
+    status.textContent = "Taking you to secure payment…";
+    location.href = data.payment_url;
+    return;
+  } catch (err) {
+    status.textContent = err.message || "Your application was not sent. Please try again.";
+  }
+  button.disabled = false;
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
